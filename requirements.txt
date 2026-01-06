@@ -1,0 +1,11 @@
+torch
+torchvision
+transformers
+trl
+datasets
+accelerate
+gymnasium
+stable_baselines3
+shimmy
+numpy
+matplotlib
